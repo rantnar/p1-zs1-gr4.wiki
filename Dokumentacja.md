@@ -81,7 +81,7 @@ Po uruchomieniu programu, możesz skorzystać z opcji "-h" lub "--help", aby uzy
 ## Funkcje
 
 
-### Funkcja `get_cached_data(currency, date)`
+### get_cached_data(currency, date)
 
 Opis:
 - Odczytuje dane z pliku 'cache.json' dla danej waluty i daty, zwracając je, jeśli istnieją.
